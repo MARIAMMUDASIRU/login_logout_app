@@ -1,12 +1,25 @@
+import { useState } from "react";
 import LoginButton from "./components/LoginButton";
-import LoginButton from "./components/LoginButton";
+import LogoutButton from "./components/LoginButton";
+import HomePage from "./components/HomePage";
 
 function App() {
+  const [loggedIn, setLoggedIn] = useState(false);
+
+  const login = () => setLoggedIn(true);
+  const logout = () => setLoggedIn(false);
+
   return (
-    <div>
-      <LoginButton />
-      <LogoutButton />
-    </div>
+    <>
+      {loggedIn ? (
+        <div>
+          <HomePage />
+          <LogoutButton logout={logout} />
+        </div>
+      ) : (
+        <LoginButton login={login} />
+      )}
+    </>
   );
 }
 
