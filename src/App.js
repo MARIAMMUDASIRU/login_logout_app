@@ -1,6 +1,6 @@
 import { useState } from "react";
 import LoginButton from "./components/LoginButton";
-import LogoutButton from "./components/LoginButton";
+import LogoutButton from "./components/LogoutButton";
 import HomePage from "./components/HomePage";
 
 function App() {

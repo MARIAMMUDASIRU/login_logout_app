@@ -1,5 +1,5 @@
 function LoginButton(props) {
-  return <button onClicl={props.login}>Login</button>;
+  return <button onClick={props.login}>Login</button>;
 }
 
 export default LoginButton;
