@@ -2,6 +2,7 @@ import { useState } from "react";
 import LoginButton from "./components/LoginButton";
 import LogoutButton from "./components/LogoutButton";
 import HomePage from "./components/HomePage";
+import Prompt from "./components/Prompt";
 
 function App() {
   const [loggedIn, setLoggedIn] = useState(false);
@@ -17,7 +18,10 @@ function App() {
           <LogoutButton logout={logout} />
         </div>
       ) : (
-        <LoginButton login={login} />
+        <div>
+          <LoginButton login={login} />
+          <Prompt />
+        </div>
       )}
     </>
   );
