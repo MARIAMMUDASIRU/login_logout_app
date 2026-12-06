@@ -1,5 +1,5 @@
 function Prompt(props) {
-  return <h1>You need to log in first</h1>;
+  return <h1>{props.message}</h1>;
 }
 
 export default Prompt;
